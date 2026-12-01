@@ -247,6 +247,11 @@ int main(int argc, char** argv) {
     auto t0 = Clock::now();
     std::string outcome;
 
+    // The app being opened is foreground from the first moment, as on Android. Without this,
+    // the killer sees a half-started app with no importance yet and kills it mid-launch.
+    write_meta(opt.meta, app.profile.name, 0, k + 1, launches[static_cast<std::size_t>(a)] + 1);
+    set_oom_adj(app.pid, 0);
+
     if (app.alive()) {
       auto swapped = app.cg.swap_current();
       if (app.command("launch")) {
