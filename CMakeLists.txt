@@ -13,7 +13,8 @@ add_compile_options(-Wall -Wextra -Wpedantic -Werror)
 # No syscalls in here, so it is all unit testable.
 add_library(headroom_core
   src/core/kv.cpp
-  src/core/psi.cpp)
+  src/core/psi.cpp
+  src/core/policy.cpp)
 target_include_directories(headroom_core PUBLIC src)
 
 enable_testing()
