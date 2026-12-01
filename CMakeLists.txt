@@ -15,7 +15,8 @@ add_library(headroom_core
   src/core/kv.cpp
   src/core/psi.cpp
   src/core/policy.cpp
-  src/core/config.cpp)
+  src/core/config.cpp
+  src/core/pressure.cpp)
 target_include_directories(headroom_core PUBLIC src)
 
 enable_testing()
