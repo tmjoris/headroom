@@ -15,3 +15,11 @@ add_library(headroom_core
   src/core/kv.cpp
   src/core/psi.cpp)
 target_include_directories(headroom_core PUBLIC src)
+
+enable_testing()
+find_package(GTest REQUIRED)
+add_executable(headroom_tests
+  tests/parsers_test.cpp)
+target_link_libraries(headroom_tests PRIVATE headroom_core GTest::gtest_main)
+include(GoogleTest)
+gtest_discover_tests(headroom_tests)
