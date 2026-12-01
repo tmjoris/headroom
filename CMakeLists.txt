@@ -14,7 +14,8 @@ add_compile_options(-Wall -Wextra -Wpedantic -Werror)
 add_library(headroom_core
   src/core/kv.cpp
   src/core/psi.cpp
-  src/core/policy.cpp)
+  src/core/policy.cpp
+  src/core/config.cpp)
 target_include_directories(headroom_core PUBLIC src)
 
 enable_testing()
