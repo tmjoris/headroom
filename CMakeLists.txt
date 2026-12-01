@@ -20,7 +20,8 @@ target_include_directories(headroom_core PUBLIC src)
 enable_testing()
 find_package(GTest REQUIRED)
 add_executable(headroom_tests
-  tests/parsers_test.cpp)
+  tests/parsers_test.cpp
+  tests/policy_test.cpp)
 target_link_libraries(headroom_tests PRIVATE headroom_core GTest::gtest_main)
 include(GoogleTest)
 gtest_discover_tests(headroom_tests)
