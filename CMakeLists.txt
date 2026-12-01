@@ -12,5 +12,6 @@ add_compile_options(-Wall -Wextra -Wpedantic -Werror)
 # Pure logic: parsing, config validation, victim choice, pressure classification.
 # No syscalls in here, so it is all unit testable.
 add_library(headroom_core
-  src/core/kv.cpp)
+  src/core/kv.cpp
+  src/core/psi.cpp)
 target_include_directories(headroom_core PUBLIC src)
