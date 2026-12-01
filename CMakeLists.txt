@@ -21,6 +21,10 @@ add_library(headroom_core
   src/core/workload.cpp)
 target_include_directories(headroom_core PUBLIC src)
 
+# Thin wrappers over cgroup v2 files.
+add_library(headroom_sys src/sys/cgroup.cpp)
+target_link_libraries(headroom_sys PUBLIC headroom_core)
+
 enable_testing()
 find_package(GTest REQUIRED)
 add_executable(headroom_tests
