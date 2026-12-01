@@ -1,0 +1,1 @@
+{"run":"churn-guarded","mode":"zram","workload":"zipf","budget_mb":6000,"killer":"policy=lru churn_guard=on"}

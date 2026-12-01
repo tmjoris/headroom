@@ -1,0 +1,1 @@
+{"workload":"zipf","launches":120,"hot":66,"warm":22,"cold":32,"failed":0,"second_round_hot":0,"p50_ms":14.0,"p95_ms":765.1,"warm_p50_ms":186.5,"cold_p50_ms":407.8,"kernel_oom_kills":0}

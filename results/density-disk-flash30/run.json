@@ -1,0 +1,1 @@
+{"run":"density-disk-flash30","mode":"disk","workload":"flash30","budget_mb":1600,"killer":"policy=lru"}

@@ -1,0 +1,2 @@
+{"event":"start","policy":"lru","psi_some_ms":150,"psi_full_ms":700,"churn_guard":true,"partial_stall_alone":false,"refault_limit":2000}
+{"event":"stop"}

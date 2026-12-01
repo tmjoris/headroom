@@ -1,0 +1,1 @@
+{"run":"policy-heaviest-zipf","mode":"zram","workload":"zipf","budget_mb":1200,"killer":"policy=heaviest"}

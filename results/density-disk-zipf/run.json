@@ -1,0 +1,1 @@
+{"run":"density-disk-zipf","mode":"disk","workload":"zipf","budget_mb":1600,"killer":"policy=lru"}

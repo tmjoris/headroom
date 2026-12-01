@@ -1,0 +1,1 @@
+{"run":"density-none-zipf","mode":"none","workload":"zipf","budget_mb":1600,"killer":"policy=lru"}

@@ -1,0 +1,1 @@
+{"run":"policy-frequency-zipf","mode":"zram","workload":"zipf","budget_mb":1200,"killer":"policy=frequency"}

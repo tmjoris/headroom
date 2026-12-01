@@ -1,0 +1,1 @@
+{"run":"killer-alone-zipf","mode":"zram","workload":"zipf","budget_mb":1200,"killer":"policy=lru partial_stall_alone=on"}

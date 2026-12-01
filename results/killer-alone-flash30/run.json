@@ -1,0 +1,1 @@
+{"run":"killer-alone-flash30","mode":"zram","workload":"flash30","budget_mb":1200,"killer":"policy=lru partial_stall_alone=on"}

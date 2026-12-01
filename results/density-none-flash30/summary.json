@@ -1,0 +1,1 @@
+{"workload":"flash30","launches":60,"hot":15,"warm":0,"cold":45,"failed":0,"second_round_hot":15,"p50_ms":219.1,"p95_ms":467.1,"warm_p50_ms":0.0,"cold_p50_ms":267.6,"kernel_oom_kills":25}
