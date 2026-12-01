@@ -8,3 +8,9 @@ if(NOT CMAKE_BUILD_TYPE)
   set(CMAKE_BUILD_TYPE Release)
 endif()
 add_compile_options(-Wall -Wextra -Wpedantic -Werror)
+
+# Pure logic: parsing, config validation, victim choice, pressure classification.
+# No syscalls in here, so it is all unit testable.
+add_library(headroom_core
+  src/core/kv.cpp)
+target_include_directories(headroom_core PUBLIC src)
