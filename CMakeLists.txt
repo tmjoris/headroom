@@ -26,6 +26,9 @@ add_library(headroom_sys src/sys/cgroup.cpp)
 target_link_libraries(headroom_sys PUBLIC headroom_core)
 # A synthetic app: holds a heap with a chosen compressibility and reports relaunch cost.
 add_executable(appsim src/appsim/main.cpp)
+# The mini low-memory killer.
+add_executable(headroomd src/killer/main.cpp)
+target_link_libraries(headroomd PRIVATE headroom_sys)
 
 enable_testing()
 find_package(GTest REQUIRED)
