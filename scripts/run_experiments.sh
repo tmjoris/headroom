@@ -88,6 +88,7 @@ run() {
   rmdir "$APPS" 2>/dev/null || true   # a fresh cgroup per run, so its counters start at zero
 }
 
+[ -e /sys/block/zram0 ] || modprobe zram num_devices=1
 mkdir -p "$CG"
 echo +memory > /sys/fs/cgroup/cgroup.subtree_control
 
